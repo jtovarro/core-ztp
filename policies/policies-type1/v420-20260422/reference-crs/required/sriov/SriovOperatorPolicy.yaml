@@ -1,0 +1,22 @@
+# required: yes
+# count: 1
+---
+apiVersion: policy.open-cluster-management.io/v1beta1
+kind: OperatorPolicy
+metadata:
+  name: sriov-network-operator-policy
+spec:
+  remediationAction: inform
+  severity: medium
+  complianceType: musthave
+  subscription:
+    name: sriov-network-operator
+    startingCSV: sriov-network-operator.v4.20.0-202611041431
+    channel: stable
+    namespace: openshift-sriov-network-operator
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+  upgradeApproval: Automatic
+  versions:
+    - sriov-network-operator.v4.20.0-202611041431
+    #- sriov-network-operator.v4.20.0-202611201826

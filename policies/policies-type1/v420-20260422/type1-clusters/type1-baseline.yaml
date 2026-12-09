@@ -20,7 +20,8 @@ policies:
     manifests:   
       - path: reference-crs/required/sriov/SriovSubscriptionNS.yaml
       - path: reference-crs/required/sriov/SriovSubscriptionOperGroup.yaml
-      - path: reference-crs/required/sriov/SriovSubscription.yaml
+      - path: reference-crs/required/sriov/SriovOperatorPolicy.yaml
+      #- path: reference-crs/required/sriov/SriovSubscription.yaml
         # patches:
         # - spec:
         #     installPlanApproval: Manual
