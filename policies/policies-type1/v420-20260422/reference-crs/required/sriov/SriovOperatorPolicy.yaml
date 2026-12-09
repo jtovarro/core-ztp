@@ -19,4 +19,3 @@ spec:
   upgradeApproval: Automatic
   versions:
     - sriov-network-operator.v4.20.0-202611041431
-    #- sriov-network-operator.v4.20.0-202611201826
