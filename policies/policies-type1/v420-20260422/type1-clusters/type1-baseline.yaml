@@ -26,7 +26,7 @@ policies:
             subscription:
               startingCSV: sriov-network-operator.v4.20.0-202611201826
             versions:
-              - sriov-network-operator.v4.20.0-202611041431
+              #- sriov-network-operator.v4.20.0-202611041431
               - sriov-network-operator.v4.20.0-202611201826
       #- path: reference-crs/required/sriov/SriovSubscription.yaml
         # patches:
