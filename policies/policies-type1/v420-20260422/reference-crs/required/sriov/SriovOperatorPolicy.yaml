@@ -6,7 +6,7 @@ kind: OperatorPolicy
 metadata:
   name: sriov-network-operator-policy
 spec:
-  remediationAction: inform
+  remediationAction: enforce
   severity: medium
   complianceType: musthave
   subscription:

@@ -11,7 +11,7 @@ policyDefaults:
     labelSelector:
       matchLabels:
         config-version-type1: "v420-20260422"
-  remediationAction: "enforce"
+  remediationAction: "inform"
 policies:
   # type1 cluster OLM operators
   - name: type1-operator-subs-v4.20
