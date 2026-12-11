@@ -18,8 +18,8 @@ policies:
     policyAnnotations:
       ran.openshift.io/ztp-deploy-wave: "5"
     manifests:
-      - path: reference-crs/required/sriov/nmstateNS.yaml
-      - path: reference-crs/required/sriov/nmstateOperatorPolicy.yaml
+      - path: reference-crs/required/nmstate/nmstateNS.yaml
+      - path: reference-crs/required/nmstate/nmstateOperatorPolicy.yaml
         patches:
         - spec:
             subscription:
