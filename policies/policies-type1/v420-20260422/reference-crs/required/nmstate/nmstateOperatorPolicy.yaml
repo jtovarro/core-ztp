@@ -1,0 +1,20 @@
+# required: yes
+# count: 1
+apiVersion: policy.open-cluster-management.io/v1beta1
+kind: OperatorPolicy
+metadata:
+  name: nmstate-operator-policy
+spec:
+  complianceType: musthave
+  remediationAction: enforce
+  severity: medium
+  subscription:
+    channel: stable
+    name: kubernetes-nmstate-operator
+    namespace: openshift-nmstate
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+    startingCSV: kubernetes-nmstate-operator.4.20.0-202510151915
+  upgradeApproval: Automatic
+  versions:
+    - kubernetes-nmstate-operator.4.20.0-202510151915

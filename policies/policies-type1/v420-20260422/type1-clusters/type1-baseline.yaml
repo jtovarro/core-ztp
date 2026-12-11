@@ -17,19 +17,28 @@ policies:
   - name: type1-operator-subs-v4.20
     policyAnnotations:
       ran.openshift.io/ztp-deploy-wave: "5"
-    manifests:   
-      - path: reference-crs/required/sriov/SriovSubscriptionNS.yaml
-      - path: reference-crs/required/sriov/SriovSubscriptionOperGroup.yaml
-      - path: reference-crs/required/sriov/SriovOperatorPolicy.yaml
+    manifests:
+      - path: reference-crs/required/sriov/nmstateNS.yaml
+      - path: reference-crs/required/sriov/nmstateOperatorPolicy.yaml
         patches:
         - spec:
             subscription:
-              startingCSV: sriov-network-operator.v4.20.0-202611041431
+              startingCSV: kubernetes-nmstate-operator.4.20.0-202510151915
             versions:
-              - sriov-network-operator.v4.20.0-202611041431
-              - sriov-network-operator.v4.20.0-202611201826
-      #- path: reference-crs/required/sriov/SriovSubscription.yaml
-        # patches:
-        # - spec:
-        #     installPlanApproval: Manual
+              - kubernetes-nmstate-operator.4.20.0-202510151915
+              - kubernetes-nmstate-operator.4.20.0-202611231106
+      # - path: reference-crs/required/sriov/SriovSubscriptionNS.yaml
+      # - path: reference-crs/required/sriov/SriovSubscriptionOperGroup.yaml
+      # - path: reference-crs/required/sriov/SriovOperatorPolicy.yaml
+      #   patches:
+      #   - spec:
+      #       subscription:
+      #         startingCSV: sriov-network-operator.v4.20.0-202611041431
+      #       versions:
+      #         - sriov-network-operator.v4.20.0-202611041431
+      #         - sriov-network-operator.v4.20.0-202611201826
+      # - path: reference-crs/required/sriov/SriovSubscription.yaml
+      #   patches:
+      #   - spec:
+      #       installPlanApproval: Manual
 ...
